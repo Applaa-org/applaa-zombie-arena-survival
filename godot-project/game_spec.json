@@ -1,0 +1,274 @@
+{
+  "game": {
+    "name": "Zombie Arena Survivor",
+    "type": "2D",
+    "description": "A top-down survival shooter set in a post-apocalyptic abandoned research base. As a lone survivor, fend off endless waves of zombies infected by a failed experiment. Survive as long as possible by shooting zombies, picking up power-ups, and achieving high scores with headshots and combos. Unlock new characters, weapons, and arena skins as rewards.",
+    "genre": "shooter",
+    "version": "1.0.0"
+  },
+  "settings": {
+    "window": {
+      "width": 1280,
+      "height": 720,
+      "resizable": true
+    },
+    "physics": {
+      "enabled": true,
+      "gravity": {
+        "x": 0,
+        "y": 980
+      }
+    },
+    "rendering": {}
+  },
+  "scenes": [
+    {
+      "name": "Main",
+      "type": "2D",
+      "path": "res://scenes/Main.tscn",
+      "nodes": [
+        {
+          "name": "Root",
+          "type": "Node2D",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "children": [
+            {
+              "name": "Survivor",
+              "type": "CharacterBody2D",
+              "position": {
+                "x": 100,
+                "y": 300,
+                "z": 0
+              },
+              "children": [
+                {
+                  "name": "Sprite2D",
+                  "type": "Sprite2D",
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "properties": {
+                    "texture": ""
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Camera",
+              "type": "Camera2D",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 5
+              },
+              "properties": {}
+            },
+            {
+              "name": "Slow Walker",
+              "type": "CharacterBody2D",
+              "position": {
+                "x": 300,
+                "y": 300,
+                "z": 0
+              },
+              "children": [
+                {
+                  "name": "Sprite2D",
+                  "type": "Sprite2D",
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "properties": {
+                    "texture": ""
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Fast Sprinter",
+              "type": "CharacterBody2D",
+              "position": {
+                "x": 400,
+                "y": 300,
+                "z": 0
+              },
+              "children": [
+                {
+                  "name": "Sprite2D",
+                  "type": "Sprite2D",
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "properties": {
+                    "texture": ""
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Exploding Zombie",
+              "type": "CharacterBody2D",
+              "position": {
+                "x": 500,
+                "y": 300,
+                "z": 0
+              },
+              "children": [
+                {
+                  "name": "Sprite2D",
+                  "type": "Sprite2D",
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "properties": {
+                    "texture": ""
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Tank Mutant",
+              "type": "CharacterBody2D",
+              "position": {
+                "x": 600,
+                "y": 300,
+                "z": 0
+              },
+              "children": [
+                {
+                  "name": "Sprite2D",
+                  "type": "Sprite2D",
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "properties": {
+                    "texture": ""
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "type": "Camera2D",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ],
+  "assets": {
+    "sprites": [
+      {
+        "name": "player",
+        "path": "res://assets/sprites/survivor.png",
+        "type": "character"
+      },
+      {
+        "name": "slow_walker",
+        "path": "res://assets/sprites/zombie_walker.png",
+        "type": "enemy"
+      },
+      {
+        "name": "fast_sprinter",
+        "path": "res://assets/sprites/zombie_sprinter.png",
+        "type": "enemy"
+      },
+      {
+        "name": "exploding_zombie",
+        "path": "res://assets/sprites/zombie_exploder.png",
+        "type": "enemy"
+      },
+      {
+        "name": "tank_mutant",
+        "path": "res://assets/sprites/zombie_tank.png",
+        "type": "enemy"
+      },
+      {
+        "name": "bullet",
+        "path": "res://assets/sprites/bullet.png",
+        "type": "projectile"
+      },
+      {
+        "name": "health_pack",
+        "path": "res://assets/sprites/health_pack.png",
+        "type": "item"
+      },
+      {
+        "name": "ammo_pack",
+        "path": "res://assets/sprites/ammo_pack.png",
+        "type": "item"
+      },
+      {
+        "name": "double_damage",
+        "path": "res://assets/sprites/powerup_damage.png",
+        "type": "item"
+      },
+      {
+        "name": "speed_boost",
+        "path": "res://assets/sprites/powerup_speed.png",
+        "type": "item"
+      },
+      {
+        "name": "shield",
+        "path": "res://assets/sprites/powerup_shield.png",
+        "type": "item"
+      }
+    ],
+    "sounds": [
+      {
+        "name": "shoot",
+        "path": "res://assets/sounds/shoot.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "zombie_death",
+        "path": "res://assets/sounds/zombie_death.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "explosion",
+        "path": "res://assets/sounds/explosion.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "pickup",
+        "path": "res://assets/sounds/pickup.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "headshot",
+        "path": "res://assets/sounds/headshot.wav",
+        "type": "sfx"
+      },
+      {
+        "name": "hurt",
+        "path": "res://assets/sounds/hurt.wav",
+        "type": "sfx"
+      }
+    ],
+    "music": [
+      {
+        "name": "background",
+        "path": "res://assets/music/tension_loop.ogg"
+      },
+      {
+        "name": "wave_start",
+        "path": "res://assets/music/wave_start.ogg"
+      }
+    ]
+  },
+  "scripts": []
+}
